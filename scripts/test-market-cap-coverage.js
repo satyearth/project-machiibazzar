@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Machli Bazzar — Market Capitalization Coverage & Pipeline Test Suite
+ * Machii Bazzar — Market Capitalization Coverage & Pipeline Test Suite
  *
  * Verifies:
  * 1. Verified Market Cap coverage across > 300 stocks (> 5,000 stocks, >99% coverage).
@@ -55,7 +55,7 @@ async function runAsyncTest(name, fn) {
 
 async function runAllTests() {
   console.log('================================================================');
-  console.log(' MACHLI BAZZAR — MARKET CAP COVERAGE & PIPELINE VERIFICATION');
+  console.log(' MACHII BAZZAR — MARKET CAP COVERAGE & PIPELINE VERIFICATION');
   console.log('================================================================\n');
 
   // Load production dataset

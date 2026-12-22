@@ -151,7 +151,7 @@ function resolveTargetTradingDate(options = {}) {
 
 function writeLocalDatasetAtomically(targetPath, backupPath, marketStats, mergedStocks, istFormattedString, compileTime) {
   const serializedStocks = mergedStocks.map(s => `  ${JSON.stringify(s)}`).join(',\n');
-  const outputJs = `/* machli bazarr - Complete Stock Market Dataset (NSE + BSE) */
+  const outputJs = `/* machii bazzar - Complete Stock Market Dataset (NSE + BSE) */
 /* Trading Date: ${marketStats.tradingDate} | Compiled UTC: ${compileTime.toISOString()} | IST: ${istFormattedString} */
 /* Data Status: End-of-day official exchange Bhavcopy (NSE + BSE) */
 

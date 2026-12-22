@@ -1,4 +1,4 @@
-// Machli Bazzar — Verified Company Logo Ticker Aliases
+// Machii Bazzar — Verified Company Logo Ticker Aliases
 // Bridges historical symbols, exchange ticker formatting differences, and partly-paid shares
 // to the official vector logo identifiers on https://api.dharun.dev/v1/logos/
 (function() {

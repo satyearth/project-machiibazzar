@@ -1,6 +1,6 @@
 /**
  * audit-logo-coverage.js
- * Comprehensive logo coverage audit for Machli Bazzar against India API (api.dharun.dev)
+ * Comprehensive logo coverage audit for Machii Bazzar against India API (api.dharun.dev)
  */
 
 const fs = require('fs');
@@ -93,7 +93,7 @@ function loadMachliStocks() {
 
 async function runAudit() {
   console.log('================================================================');
-  console.log(' MACHLI BAZZAR — COMPLETE LOGO COVERAGE AUDIT');
+  console.log(' MACHII BAZZAR — COMPLETE LOGO COVERAGE AUDIT');
   console.log('================================================================\n');
 
   const [apiCatalog, stocks] = await Promise.all([
@@ -101,7 +101,7 @@ async function runAudit() {
     loadMachliStocks()
   ]);
 
-  console.log(`Auditing ${stocks.length} Machli Bazzar stocks against ${apiCatalog.length} API companies...\n`);
+  console.log(`Auditing ${stocks.length} Machii Bazzar stocks against ${apiCatalog.length} API companies...\n`);
 
   // Build indexes for the API catalog
   const isinMap = new Map();
@@ -259,7 +259,7 @@ async function runAudit() {
   console.log(`- Alias recovered: ${aliasRecovered.length}`);
 
   // Write LOGO_COVERAGE_AUDIT.md
-  const reportContent = `# Machli Bazzar — Company Logo Coverage Audit
+  const reportContent = `# Machii Bazzar — Company Logo Coverage Audit
 
 **Date:** ${new Date().toISOString().split('T')[0]}  
 **Provider:** India Company Logo API ([api.dharun.dev](https://api.dharun.dev/docs/logos))  
@@ -288,7 +288,7 @@ async function runAudit() {
 ## 2. API Catalog & Resolution Methodology
 
 1. **Primary Identifier — ISIN**:
-   Every stock in Machli Bazzar contains an official 12-character ISIN (\`INE...\` / \`IN9...\`).
+   Every stock in Machii Bazzar contains an official 12-character ISIN (\`INE...\` / \`IN9...\`).
    The India API indexes companies natively by ISIN. ISIN lookup prevents any ticker collision between renamed or delisted companies.
 2. **Secondary Identifier — Official NSE Symbol**:
    For dual-listed and NSE-only equities, the official NSE trading symbol is resolved.
@@ -297,7 +297,7 @@ async function runAudit() {
 4. **Verified Alias Map (\`LOGO_ALIASES\`)**:
    ${Object.keys(verifiedAliases).length} verified mappings bridge ISINs, legacy tickers, reformatted symbols, and partly-paid shares directly to the API's published vector logo.
 5. **Initials Fallback Badge**:
-   For the ${missingCount + monogramCount} securities without an official published logo, Machli Bazzar's inline \`onerror\` fallback automatically hides the missing image and displays the company's 2-letter uppercase initials tile without layout shifts or console errors.
+   For the ${missingCount + monogramCount} securities without an official published logo, Machii Bazzar's inline \`onerror\` fallback automatically hides the missing image and displays the company's 2-letter uppercase initials tile without layout shifts or console errors.
 
 ---
 
@@ -312,7 +312,7 @@ ${matchedRealLogo.slice(0, 25).map(m => `| \`${m.stock.symbol}\` | ${m.stock.com
 
 ## 4. Stocks with API Monogram Fallback Only (\`hasLogo: false\`)
 
-These ${monogramCount} companies are indexed in the India API catalogue but do not currently possess an approved vector trademark. The API provides a generic monogram SVG with header \`X-Logo-Fallback: monogram\`. Machli Bazzar renders its native ink-styled 2-letter badge for consistent typography.
+These ${monogramCount} companies are indexed in the India API catalogue but do not currently possess an approved vector trademark. The API provides a generic monogram SVG with header \`X-Logo-Fallback: monogram\`. Machii Bazzar renders its native ink-styled 2-letter badge for consistent typography.
 
 | Symbol | Company Name | ISIN | Exchange | Reason |
 | :--- | :--- | :--- | :---: | :--- |

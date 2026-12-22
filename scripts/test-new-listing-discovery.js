@@ -1,5 +1,5 @@
 /**
- * MACHLI BAZZAR — NEW LISTED STOCK DISCOVERY & RECONCILIATION TEST SUITE
+ * MACHII BAZZAR — NEW LISTED STOCK DISCOVERY & RECONCILIATION TEST SUITE
  *
  * Tests:
  * 1. New Listing Detection (Mainboard & SME)
@@ -113,7 +113,7 @@ function detectUniverseChanges(previousUniverse, currentUniverse) {
 
 async function runTests() {
   console.log('================================================================');
-  console.log(' MACHLI BAZZAR — NEW LISTING DISCOVERY TEST SUITE');
+  console.log(' MACHII BAZZAR — NEW LISTING DISCOVERY TEST SUITE');
   console.log('================================================================\n');
 
   // Load production dataset

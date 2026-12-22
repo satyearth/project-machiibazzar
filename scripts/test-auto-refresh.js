@@ -1,5 +1,5 @@
 /**
- * Machli Bazzar — Auto-Refresh on Website Open Test Suite
+ * Machii Bazzar — Auto-Refresh on Website Open Test Suite
  *
  * Verifies:
  * 1. Indian stock exchange calendar and IST timezone calculation.
@@ -84,7 +84,7 @@ function invokeMockHandler(url, method = 'GET') {
 
 async function runAutoRefreshTestSuite() {
   console.log('================================================================');
-  console.log(' MACHLI BAZZAR — AUTO-REFRESH ON OPEN TEST SUITE');
+  console.log(' MACHII BAZZAR — AUTO-REFRESH ON OPEN TEST SUITE');
   console.log('================================================================\n');
 
   // Group 1: Exchange Calendar & Timezone

@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * MACHLI BAZZAR — MISSING STOCK AUDIT & ENTITY RESOLUTION SUITE
+ * MACHII BAZZAR — MISSING STOCK AUDIT & ENTITY RESOLUTION SUITE
  *
  * Dynamically reconciles 100% of eligible NSE & BSE equities from the active
  * 6-session BhavCopy window against js/stocks-data.js, and verifies canonical
@@ -46,7 +46,7 @@ async function runMissingStockAudit() {
   const HISTORICAL_DATES = MARKET_STATS.historicalSessions?.activeWindowSessions || getRecentTradingSessions(TARGET_DATE, 6);
 
   console.log('================================================================');
-  console.log(' MACHLI BAZZAR — MISSING STOCK AUDIT & ENTITY RESOLUTION SUITE');
+  console.log(' MACHII BAZZAR — MISSING STOCK AUDIT & ENTITY RESOLUTION SUITE');
   console.log(` Target Session Date : ${TARGET_DATE}`);
   console.log('================================================================\n');
 

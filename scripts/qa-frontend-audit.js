@@ -1,5 +1,5 @@
 /**
- * Machli Bazzar — Phase 2: Complete Frontend Functionality & UI QA Test Suite
+ * Machii Bazzar — Phase 2: Complete Frontend Functionality & UI QA Test Suite
  *
  * Simulates and verifies:
  * 1. Stock Universe Search & Filtering (Symbol, Name, NSE Symbol, BSE Scrip Code, ISIN, Sector, Industry)
@@ -19,7 +19,7 @@ const path = require('path');
 const vm = require('vm');
 
 console.log('================================================================');
-console.log(' MACHLI BAZZAR — PHASE 2: FRONTEND FUNCTIONALITY & UI QA SUITE');
+console.log(' MACHII BAZZAR — PHASE 2: FRONTEND FUNCTIONALITY & UI QA SUITE');
 console.log('================================================================\n');
 
 // Load STOCKS_DATA and MARKET_STATS

@@ -3,6 +3,14 @@
   "version": "2.0.0",
   "private": true,
   "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satyearth/project-machiibazzar.git"
+  },
+  "homepage": "https://machiibazzar.vercel.app/",
+  "bugs": {
+    "url": "https://github.com/satyearth/project-machiibazzar/issues"
+  },
   "scripts": {
     "start": "node server.js",
     "test": "node tests/run-all.js && node scripts/verify-dataset.js && node scripts/qa-frontend-audit.js && node scripts/missing-stock-audit.js && node scripts/test-new-listing-discovery.js && node scripts/test-auto-refresh.js && node scripts/test-pipeline.js",
