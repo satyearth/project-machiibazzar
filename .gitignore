@@ -6,8 +6,7 @@ playwright-report/
 blob-report/
 .cache/
 *.tmp
-.vscode/*
-!.vscode/settings.json
+.vscode/
 .backup/
 downloads/*.json
 downloads/*.csv
